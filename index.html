@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090811">
+  <title>AYKO BOT — Your Server, Your Control</title>
+  <meta name="description" content="Meet AYKO BOT: AI, moderation, music, voice tools and powerful server utilities for your Discord community.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">A</span><span>AYKO<span class="brand-muted"> BOT</span></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+    <nav id="navLinks">
+      <a class="active" href="#home">Home</a><a href="#features">Features</a><a href="#commands">Commands</a><a href="#dashboard">Dashboard</a>
+    </nav>
+    <a class="button button-small button-outline" href="#invite">Add to Discord <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> YOUR DISCORD SERVER, UPGRADED</div>
+        <h1>More power.<br><span class="gradient-text">One bot.</span></h1>
+        <p class="hero-lead">Meet AYKO BOT — your all-in-one companion for smarter conversations, music, moderation and a better server experience.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#invite">Invite AYKO <span>↗</span></a><a class="button button-ghost" href="#features">Explore features <span>↓</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>A</i><i>✦</i><i>⌁</i></div><span>Built to make your community better.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="bot-card">
+          <div class="bot-card-top"><span class="mini-dot"></span> AYKO BOT <span class="online-label">● ONLINE</span></div>
+          <div class="bot-emblem"><div class="emblem-glow"></div><span>A</span></div>
+          <h2>Always ready.</h2><p>Your server's new favorite teammate.</p>
+          <div class="bot-stats"><div><strong>AI</strong><small>SMART CHAT</small></div><div><strong>24/7*</strong><small>YOUR COMPANION</small></div><div><strong>∞</strong><small>POSSIBILITIES</small></div></div>
+          <div class="bot-card-foot"><span>✦ Premium experience</span><span>AYKO SYSTEMS</span></div>
+        </div>
+        <div class="float-chip chip-one">✦ AI Assistant</div><div class="float-chip chip-two">♫ Music controls</div><div class="float-chip chip-three">⌘ Server tools</div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap"><span>MADE FOR COMMUNITIES</span><i></i><span>SMARTER SERVERS</span><i></i><span>POWERED BY AYKO</span></section>
+
+    <section class="section-wrap section" id="features">
+      <div class="section-heading"><div><div class="eyebrow">WHAT AYKO CAN DO</div><h2>Everything you need.<br><span class="gradient-text">Nothing you don't.</span></h2></div><p>Useful tools, one familiar place. AYKO brings your community essentials together.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-featured"><div class="feature-icon">✧</div><span class="card-kicker">01 / INTELLIGENCE</span><h3>AI Chat</h3><p>Give your members a friendly assistant for questions, conversations and quick help.</p><span class="card-decoration">AI</span></article>
+        <article class="feature-card"><div class="feature-icon">♫</div><span class="card-kicker">02 / ENTERTAINMENT</span><h3>Music</h3><p>Bring music into your voice channels with convenient playback controls.</p></article>
+        <article class="feature-card"><div class="feature-icon">◈</div><span class="card-kicker">03 / PROTECTION</span><h3>Moderation</h3><p>Help keep your community organized with moderation tools.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><span class="card-kicker">04 / VOICE</span><h3>Voice Follow</h3><p>AYKO can follow its owner's voice channel when configured.</p></article>
+        <article class="feature-card"><div class="feature-icon">▤</div><span class="card-kicker">05 / VISIBILITY</span><h3>Server Logs</h3><p>Keep track of important server activity with configured log channels.</p></article>
+        <article class="feature-card"><div class="feature-icon">✳</div><span class="card-kicker">06 / MORE</span><h3>Utilities</h3><p>Helpful commands and quality-of-life features for everyday server use.</p></article>
+      </div>
+      <p class="fine-print">*Availability depends on your bot hosting and configuration. Features shown are an overview, not a guarantee that every module is enabled.</p>
+    </section>
+
+    <section class="section-wrap section commands-section" id="commands">
+      <div class="section-heading"><div><div class="eyebrow">THE COMMAND CENTER</div><h2>Simple commands.<br><span class="gradient-text">Serious control.</span></h2></div><p>Find the right command quickly. The list below is a starter showcase and can be updated to match your deployed bot.</p></div>
+      <div class="command-panel">
+        <div class="command-tabs"><button class="tab active" data-filter="all">All commands</button><button class="tab" data-filter="music">Music</button><button class="tab" data-filter="general">General</button><button class="tab" data-filter="admin">Admin</button></div>
+        <div class="command-list">
+          <div class="command-row" data-category="general"><code>/help</code><span>Show available bot commands</span><b>GENERAL</b></div>
+          <div class="command-row" data-category="general"><code>/info</code><span>View AYKO BOT information</span><b>GENERAL</b></div>
+          <div class="command-row" data-category="music"><code>!p</code><span>Play a track or add it to the queue</span><b>MUSIC</b></div>
+          <div class="command-row" data-category="music"><code>!pause</code><span>Pause the current playback</span><b>MUSIC</b></div>
+          <div class="command-row" data-category="music"><code>!resume</code><span>Resume playback</span><b>MUSIC</b></div>
+          <div class="command-row" data-category="music"><code>!skip</code><span>Skip to the next track</span><b>MUSIC</b></div>
+          <div class="command-row" data-category="admin"><code>/feen</code><span>Ask AYKO for its configured response</span><b>UTILITY</b></div>
+        </div>
+        <div class="panel-note">Command availability and permissions are controlled by the bot's code and Discord server settings.</div>
+      </div>
+    </section>
+
+    <section class="dashboard-preview section-wrap section" id="dashboard">
+      <div class="dashboard-copy"><div class="eyebrow">YOUR CONTROL ROOM</div><h2>One dashboard.<br><span class="gradient-text">Your whole server.</span></h2><p>A clean place to manage AYKO settings. Connect Discord authentication and the secure backend to enable live server configuration.</p><a class="button button-primary" href="#invite">Dashboard preview <span>↗</span></a></div>
+      <div class="dash-window">
+        <div class="dash-sidebar"><div class="dash-logo">A</div><span class="side-active">▦</span><span>✧</span><span>♫</span><span>◈</span><span>⚙</span></div>
+        <div class="dash-main"><div class="dash-top"><span>SERVER OVERVIEW</span><span class="dash-user">AYKO ADMIN ◉</span></div><h3>Welcome back.</h3><p class="dash-sub">Manage your AYKO experience.</p><div class="server-tile"><div class="server-avatar">A</div><div><strong>Your Discord Server</strong><small>AYKO BOT configuration</small></div><span class="connected">PREVIEW</span></div><div class="dash-metrics"><div><small>AI CHAT</small><strong>Ready to connect</strong><em>Module settings</em></div><div><small>MUSIC</small><strong>Ready to connect</strong><em>Playback settings</em></div></div><div class="dash-setting"><span><b>Feature settings</b><small>Configure modules for your server</small></span><span class="toggle"></span></div></div>
+      </div>
+    </section>
+
+    <section class="cta section-wrap" id="invite"><div class="cta-glow"></div><div class="eyebrow">READY WHEN YOU ARE</div><h2>Give your server<br><span class="gradient-text">the AYKO upgrade.</span></h2><p>Invite AYKO BOT and bring your community tools together.</p><a class="button button-primary" href="https://discord.com/oauth2/authorize?client_id=YOUR_CLIENT_ID&permissions=0&scope=bot%20applications.commands" target="_blank" rel="noreferrer">Add to Discord <span>↗</span></a><small>Replace the placeholder Client ID and permissions with your bot's real OAuth2 invite URL.</small></section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">A</span><span>AYKO<span class="brand-muted"> BOT</span></span></a><span>© <span id="year"></span> AYKO BOT. Built for your community.</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
