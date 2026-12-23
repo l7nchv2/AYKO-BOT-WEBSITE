@@ -1,3 +1,4 @@
+
 logs
 *.log
 npm-debug.log*
@@ -6,19 +7,36 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+node_modules/
+dist/
+dist-ssr/
 *.local
 
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
 .env
+.env.*
+!.env.example
+
 .bolt/
+
+*.tsbuildinfo
+coverage/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.astro/
+.turbo/
+.nx/cache/
+.vite/
